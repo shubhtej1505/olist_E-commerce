@@ -1,0 +1,19 @@
+# Environment and secret files
+.env
+.env.*
+*.env
+*.pem
+*.key
+*.p12
+*.pfx
+*credentials*
+*secret*
+secrets/
+
+# OS and temporary/lock files
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*
+*.tmp
+*.bak
